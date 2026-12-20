@@ -1,0 +1,6 @@
+.git
+checkpoints
+deploy
+*.pt
+__pycache__
+.venv

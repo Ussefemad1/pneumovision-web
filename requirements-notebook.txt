@@ -1,0 +1,10 @@
+torch
+torchvision
+timm
+transformers
+opencv-python-headless
+scikit-learn
+numpy
+pandas
+matplotlib
+tqdm

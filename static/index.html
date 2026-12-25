@@ -20,8 +20,6 @@
       </a>
       <nav aria-label="Main">
         <a href="#try">Try it</a>
-        <a href="#model">Model</a>
-        <a href="#about">About</a>
       </nav>
     </div>
   </header>
@@ -77,38 +75,7 @@
         <p id="demo" class="warn" hidden>Demo mode: the server is running without the trained weights, so this output is random.</p>
       </div>
     </section>
-
-    <section id="model" class="wrap" aria-labelledby="model-title">
-      <h2 id="model-title">The model</h2>
-      <p class="muted">RAD-DINO (ViT-B/14, pretrained on chest X-rays) with the last 4 blocks fine-tuned and a 2-class head. Input is 336 x 336 with CLAHE contrast enhancement. Results are the mean over 3 training seeds on a held-out, patient-level test split.</p>
-      <div class="stats">
-        <div class="stat"><span class="stat-val">0.804</span><span class="stat-lbl">Test AUROC</span></div>
-        <div class="stat"><span class="stat-val">72.9%</span><span class="stat-lbl">Accuracy</span></div>
-        <div class="stat"><span class="stat-val">0.786</span><span class="stat-lbl">Precision</span></div>
-        <div class="stat"><span class="stat-val">0.644</span><span class="stat-lbl">Recall</span></div>
-      </div>
-      <ol class="steps">
-        <li><strong>Data.</strong> MIMIC-CXR-JPG v2.0.0, frontal views, one image per study, CheXpert pneumonia label. Uncertain labels and pneumonia look-alikes removed.</li>
-        <li><strong>Preprocessing.</strong> Four versions compared (original, CLAHE, CLAHE + denoising, lung crop + CLAHE). CLAHE was best on validation.</li>
-        <li><strong>Training.</strong> AdamW, cosine schedule, early stopping on validation AUROC, light rotation and brightness augmentation.</li>
-        <li><strong>Explainability.</strong> Grad-CAM on the last transformer block.</li>
-      </ol>
-    </section>
-
-    <section id="about" class="wrap" aria-labelledby="about-title">
-      <div class="card notice">
-        <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg>
-        <div>
-          <h2 id="about-title">Research demo only</h2>
-          <p>PneumoVision is a student project. It is not a medical device and must not be used to diagnose or treat anyone. Its accuracy is about 73% on the test set, so many results will be wrong. Always consult a qualified clinician.</p>
-        </div>
-      </div>
-    </section>
   </main>
-
-  <footer class="wrap footer">
-    <p>PneumoVision, AASTMT Computer Engineering, 2026</p>
-  </footer>
 
   <script src="/static/app.js" defer></script>
 </body>

@@ -1,0 +1,4 @@
+,thr_val,thr_val,acc_thr,acc_thr,prec_thr,prec_thr,rec_thr,rec_thr,f1_thr,f1_thr
+,mean,std,mean,std,mean,std,mean,std,mean,std
+version,,,,,,,,,,
+B,0.45,0.046,0.728,0.006,0.759,0.021,0.681,0.025,0.718,0.006

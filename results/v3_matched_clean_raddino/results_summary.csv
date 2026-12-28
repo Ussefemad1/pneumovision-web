@@ -1,0 +1,4 @@
+,accuracy,accuracy,precision,precision,recall,recall,f1,f1,auroc,auroc,val_auroc,val_auroc,epochs_run,epochs_run
+,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std
+version,,,,,,,,,,,,,,
+B,0.729,0.007,0.786,0.035,0.644,0.029,0.707,0.004,0.804,0.003,0.81,0.001,7.0,1.0

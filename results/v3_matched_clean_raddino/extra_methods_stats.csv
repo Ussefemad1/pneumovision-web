@@ -1,0 +1,8 @@
+method,contrast (std),entropy (bits),noise (hp std)
+original,76.47,7.77,5.17
+hist eq,76.49,7.7,5.18
+CLAHE,71.8,7.72,6.85
+gamma 0.8,74.46,7.62,5.07
+Gaussian,75.95,7.78,1.91
+median,76.3,7.76,3.34
+bilateral,76.03,7.78,3.77

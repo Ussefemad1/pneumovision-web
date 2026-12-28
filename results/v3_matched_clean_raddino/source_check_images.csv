@@ -1,0 +1,5 @@
+class,source,count,mean_height,mean_width,mean_intensity
+not pneumonia,extra,2395,546.8,512.0,121.8
+not pneumonia,old,1288,529.8,512.0,120.2
+pneumonia,extra,2395,541.6,512.0,121.1
+pneumonia,old,1288,532.3,512.0,119.4
